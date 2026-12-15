@@ -1,0 +1,6 @@
+{
+  "name": "IsoForest Lab",
+  "description": "Interactive anomaly detection workbench powered by the Isolation Forest algorithm with real-time Plotly.js visualizations and CSV analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
